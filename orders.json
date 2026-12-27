@@ -1,0 +1,40 @@
+[
+    {
+        "order_id": 1,
+        "customer": "Aibek",
+        "items": [
+            {
+                "sku": "F1",
+                "name": "Молоко",
+                "qty": 3,
+                "price": 66.5
+            },
+            {
+                "sku": "E1",
+                "name": "Наушники",
+                "qty": 1,
+                "price": 2500
+            },
+            {
+                "sku": "C1",
+                "name": "Футболка",
+                "qty": 3,
+                "price": 800
+            }
+        ],
+        "total": 4589.55
+    },
+    {
+        "order_id": 2,
+        "customer": "Aibek",
+        "items": [
+            {
+                "sku": "E2",
+                "name": "Ноутбук",
+                "qty": 1,
+                "price": 45000
+            }
+        ],
+        "total": 43000
+    }
+]
