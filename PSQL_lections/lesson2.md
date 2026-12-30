@@ -15,7 +15,6 @@ CREATE TABLE <table_name>(
     <column_name2><type(ограничение)>,
     <column_name3><type(ограничение)>
 )
-
 # Пример
 CREATE TABLE teachers(
     teacher_id SERIAL PRIMARY KEY,
@@ -134,7 +133,6 @@ WHERE full_name LIKE 'А%'
 # ILIKE - нечуствителен к регистру
 SELECT * FROM public.students
 WHERE full_name ILIKE 'а%';
-
 
 # IS (проверка на пустоту не делается через =, а через IS)
 SELECT * FROM public.course
